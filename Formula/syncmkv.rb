@@ -1,28 +1,28 @@
 class Syncmkv < Formula
   desc "Set the Matroska segment title of MKV files from tags or file names"
   homepage "https://github.com/IDisposable/syncmkv"
-  version "1.2.2"
+  version "1.2.3"
   license "MIT"
 
   on_macos do
     on_arm do
-      url "https://github.com/IDisposable/syncmkv/releases/download/v1.2.2/syncmkv_v1.2.2_darwin_arm64.tar.gz"
-      sha256 "e382d53d41db4c7309d67c1a329f69644702e9ec068637fc9d4408fabe362ce7"
+      url "https://github.com/IDisposable/syncmkv/releases/download/v1.2.3/syncmkv_v1.2.3_darwin_arm64.tar.gz"
+      sha256 "ec314e8e744fafb95911edbbcfdc2c4f10e6d7a1d08763528430d9dcf32b3d92"
     end
     on_intel do
-      url "https://github.com/IDisposable/syncmkv/releases/download/v1.2.2/syncmkv_v1.2.2_darwin_amd64.tar.gz"
-      sha256 "f8f53ceb6ba39a13eaac7d1b949578f75e21cd551d679b7012b2046162745652"
+      url "https://github.com/IDisposable/syncmkv/releases/download/v1.2.3/syncmkv_v1.2.3_darwin_amd64.tar.gz"
+      sha256 "c38dfb9145154a2651e8891aa820b5f6c75c215a469b28763bf17fc7503ae160"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/IDisposable/syncmkv/releases/download/v1.2.2/syncmkv_v1.2.2_linux_arm64.tar.gz"
-      sha256 "b78edfb62df57d2a83881de600d5de3706251ec6601623aa667fec63bc5b6d83"
+      url "https://github.com/IDisposable/syncmkv/releases/download/v1.2.3/syncmkv_v1.2.3_linux_arm64.tar.gz"
+      sha256 "0235b4508a905626fbe3c820440c3b6d6c5d99ea9c2a61b21fcf7d4fcf9cb102"
     end
     on_intel do
-      url "https://github.com/IDisposable/syncmkv/releases/download/v1.2.2/syncmkv_v1.2.2_linux_amd64.tar.gz"
-      sha256 "5c980d601b3046d0bb5a37b3b211b727b48820bb022288238ccee2dce13b861d"
+      url "https://github.com/IDisposable/syncmkv/releases/download/v1.2.3/syncmkv_v1.2.3_linux_amd64.tar.gz"
+      sha256 "99817813ddeb0a9c134a74c681d1e2047d165146ddeb11c7139acbd8ce9ff259"
     end
   end
 
